@@ -1,8 +1,5 @@
 import pandas as pd
-from pathlib import Path
 from app.services.arima_engine import generate_arima
-
-BASE_DIR = Path(__file__).resolve().parent.parent
 
 def load_and_generate_arima(sector: str) -> pd.DataFrame:
     """
@@ -13,8 +10,9 @@ def load_and_generate_arima(sector: str) -> pd.DataFrame:
     if sector not in ["bank", "oilgas"]:
         raise ValueError(f"Sector '{sector}' not supported")
 
-    tech_path = BASE_DIR / "storage" / "history" / f"{sector}_price.csv"
-    fund_path = BASE_DIR / "storage" / "history" / f"{sector}_fundamental.csv"
+    # path fleksibel sesuai struktur folder kamu
+    tech_path = f"backend/app/storage/history/{sector}_price.csv"
+    fund_path = f"backend/app/storage/history/{sector}_fundamental.csv"
 
     # load dataset
     tech_df = pd.read_csv(tech_path)

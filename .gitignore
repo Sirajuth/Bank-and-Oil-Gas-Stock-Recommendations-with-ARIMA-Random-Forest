@@ -7,23 +7,21 @@ __pycache__/
 *.env
 .env*
 
-# Backend cache
-backend/app/cache/
-
-# Node/Next
+# Node
+node_modules/
 frontend/node_modules/
 frontend/.next/
-frontend/.turbo/
 
-# Frontend git metadata
-frontend/.git/
-
-# Editor and OS files
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
+# Python caches
+backend/app/cache/
+backend/app/__pycache__/
+backend/app/core/__pycache__/
+backend/app/routers/__pycache__/
+backend/app/services/__pycache__/
 
 # Logs
 *.log
-coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
