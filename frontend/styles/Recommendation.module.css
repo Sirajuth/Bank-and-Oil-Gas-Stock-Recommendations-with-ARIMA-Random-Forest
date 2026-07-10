@@ -1,0 +1,102 @@
+.tabContent {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.sectorCard {
+  background: #e4e4e2;
+  border-radius: 16px;
+  padding: 28px 32px;
+}
+
+.sectorTitle {
+  font-family: 'Helvetica', serif;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #111;
+}
+
+.itemList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.stockRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 28px;
+  border-radius: 10px;
+  gap: 16px;
+}
+
+.signalBuy {
+  background: #2e7d32;
+  color: #fff;
+}
+
+.signalSell {
+  background: #c62828;
+  color: #fff;
+}
+
+.signalHold {
+  background: #555;
+  color: #fff;
+}
+
+.ticker {
+  font-family: 'Helvetica', serif;
+  font-size: 22px;
+  font-weight: 700;
+  min-width: 80px;
+}
+
+.priceGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-width: 100px;
+}
+
+.priceLabel {
+  font-size: 10px;
+  opacity: 0.8;
+  white-space: pre-line;
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+}
+
+.priceValue {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.signalBadge {
+  font-family: 'Helvetica', serif;
+  font-size: 22px;
+  font-weight: 700;
+  min-width: 70px;
+  text-align: right;
+}
+
+.loading {
+  text-align: center;
+  padding: 60px;
+  font-size: 14px;
+  color: #888;
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+.error {
+  text-align: center;
+  padding: 60px;
+  font-size: 14px;
+  color: #c00;
+  font-family: 'IBM Plex Mono', monospace;
+}

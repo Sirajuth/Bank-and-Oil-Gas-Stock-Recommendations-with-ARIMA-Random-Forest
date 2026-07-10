@@ -1,0 +1,116 @@
+.tabContent {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.sectorCard {
+  background: #e4e4e2;
+  border-radius: 16px;
+  padding: 28px 32px;
+}
+
+.sectorTitle {
+  font-family: 'Helvetica', serif;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+.cardBody {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 32px;
+  align-items: start;
+}
+
+.chartArea {
+  background: #888;
+  border-radius: 12px;
+  overflow: hidden;
+  min-height: 300px;
+  display: flex;
+  align-items: stretch;
+}
+
+.chartArea > * {
+  flex: 1;
+}
+
+/* recharts inside grey bg */
+.chartArea .recharts-cartesian-grid-horizontal line,
+.chartArea .recharts-cartesian-grid-vertical line {
+  stroke: #aaa;
+}
+
+.chartArea .recharts-text {
+  fill: #eee;
+}
+
+.statsArea {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.bigStats {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.bigStat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.bigStatValue {
+  font-family: 'Helvetica', serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #111;
+}
+
+.bigStatLabel {
+  font-size: 11px;
+  color: #666;
+  text-align: center;
+}
+
+.detailStats {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.detailRow {
+  display: flex;
+  justify-content: left;
+  font-size: 13px;
+  font-family: 'IBM Plex Mono', monospace;
+  color: #333;
+}
+
+.detailRow span:first-child {
+  color: #555;
+  min-width: 120px;
+}
+
+.loading {
+  text-align: center;
+  padding: 60px;
+  font-size: 14px;
+  color: #888;
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+.error {
+  text-align: center;
+  padding: 60px;
+  font-size: 14px;
+  color: #c00;
+  font-family: 'IBM Plex Mono', monospace;
+}

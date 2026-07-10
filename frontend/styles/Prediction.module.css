@@ -1,0 +1,170 @@
+.tabContent {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Search bar */
+.searchCard {
+  background: #e4e4e2;
+  border-radius: 16px;
+  padding: 22px 32px;
+}
+
+.searchRow {
+  display: flex;
+  align-items: flex-end;
+  gap: 24px;
+}
+
+.fieldGroup {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+}
+
+.fieldLabel {
+  font-family: 'Helvetica', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #111;
+  white-space: nowrap;
+}
+
+.fieldInput {
+  flex: 1;
+  border: 1.5px solid #ccc;
+  background: #fff;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: 'IBM Plex Mono', monospace;
+  color: #111;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23333' d='M6 8L0 0h12z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 36px;
+}
+
+.fieldInput:focus {
+  border-color: #555;
+}
+
+.predictBtn {
+  background: #555;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 36px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: 'IBM Plex Sans', sans-serif;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.predictBtn:hover {
+  background: #333;
+}
+
+/* Result card */
+.resultCard {
+  background: #e4e4e2;
+  border-radius: 16px;
+  padding: 28px 32px;
+}
+
+.resultTitle {
+  font-family: 'Helvetica', sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+.resultBody {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 32px;
+  align-items: start;
+}
+
+.chartArea {
+  background: #888;
+  border-radius: 12px;
+  overflow: hidden;
+  min-height: 300px;
+  display: flex;
+  align-items: stretch;
+}
+
+.chartArea > * {
+  flex: 1;
+}
+
+.statsArea {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-top: 4px;
+}
+
+.statRow {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.statLabel {
+  font-size: 11px;
+  color: #666;
+  letter-spacing: 0.04em;
+}
+
+.statValue {
+  font-family: 'Helvetica', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #111;
+}
+
+.signalBadge {
+  font-family: 'Helvetica', sans-serif;
+  font-size: 28px;
+  font-weight: 900;
+  margin-top: 8px;
+  color: #111;
+}
+
+.signalBuy {
+  color: #2e7d32;
+}
+
+.signalSell {
+  color: #c62828;
+}
+
+.signalHold {
+  color: #555;
+}
+
+.loading {
+  text-align: center;
+  padding: 60px;
+  font-size: 14px;
+  color: #888;
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+.error {
+  text-align: center;
+  padding: 60px;
+  font-size: 14px;
+  color: #c00;
+  font-family: 'IBM Plex Mono', monospace;
+}

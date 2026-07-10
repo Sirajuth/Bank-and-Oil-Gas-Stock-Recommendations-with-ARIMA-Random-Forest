@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  /* 1. Paksa semua elemen pake Helvetica dulu */
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Helvetica', 'Arial', sans-serif; /* Font Utama */
+  }
+
+  /* 2. Baru kasih pengecualian buat teks sekunder pake IBM Plex Sans */
+  /* Misalnya buat sub-title atau menu navigasi */
+  .sub-title, .nav-links, p, span {
+    font-family: 'IBM Plex Sans', sans-serif; /* Font Sekunder */
+  }
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+select, input {
+  font-family: inherit;
+}
